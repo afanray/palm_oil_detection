@@ -1,0 +1,9 @@
+# configs/data.yaml
+path: C:\Users\Hanan\Documents\DATA\projek26\palm-oil-detection\data\2_final  # Relative path dari folder tempat script training dijalankan
+train: train/images
+val: valid/images
+test: test/images
+
+# Classes
+nc: 1
+names: ['oil_palm']
